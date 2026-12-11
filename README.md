@@ -11,3 +11,4 @@ This repository contains the following files:
   - individualized feedback participants received at the end of the study
 * Functions used to analyze and feedback participants' their results during the study
 * Code to reproduce the figures and tables reported in the paper
+* List of published papers using the PACE data 
