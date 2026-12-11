@@ -1,4 +1,6 @@
-This repository contains the following files: 
+This repository contains the supplementary material for the PACE Study (Büchner et al., 2026; https://doi.org/10.31234/osf.io/9g2sq_v3): 
+
+
 * Detailed codebooks for all three parts of the study
 * Supplementary Online Material (SOM) including:
   - information on the data collection periods
